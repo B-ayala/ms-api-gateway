@@ -1,0 +1,19 @@
+{
+  "name": "chicai-api-gateway",
+  "version": "1.0.0",
+  "description": "API Gateway with hexagonal architecture",
+  "main": "src/infrastructure/server.js",
+  "scripts": {
+    "start": "node src/infrastructure/server.js",
+    "dev": "nodemon src/infrastructure/server.js"
+  },
+  "keywords": ["api-gateway", "microservices"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
